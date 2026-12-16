@@ -160,6 +160,11 @@
     margin-top: 20px; font-size: 12.5px; opacity: .6;
     max-width: 32ch; text-align: center; line-height: 1.5;
   }
+  .legal { margin: 4px 0 24px; font-size: 12.5px; text-align: center; }
+  .legal a {
+    color: #4A3B14; text-decoration: underline;
+    display: inline-block; padding: 10px 6px;
+  }
 </style>
 
 <img class="icon" alt="Vircle"
@@ -213,6 +218,12 @@
 
 <p class="foot">Free to download. AI-generated characters; every story is fiction.</p>
 
+<p class="legal">
+  <a href="https://www.vircle.ai/privacy-policy">Privacy</a>
+  <a href="https://www.vircle.ai/terms-and-conditions">Terms</a>
+  <a href="mailto:info@vircle.ai">Support</a>
+</p>
+
 <script>
 /* The ONLY script on this page, and it touches nothing but a class name.
  *
@@ -246,7 +257,10 @@
    */
   var PID = { ig: "instagram", tt: "tiktok", yt: "youtube" };
   var src = (location.search.match(/[?&]src=([a-z]+)/i) || [])[1];
-  var pid = PID[(src || "").toLowerCase()];
+  /* Own keys only: a bare lookup would also find inherited names, so
+   * ?src=constructor or ?src=toString wrote function text into the pid. */
+  var key = (src || "").toLowerCase();
+  var pid = Object.prototype.hasOwnProperty.call(PID, key) ? PID[key] : "";
   if (pid) {
     var a = document.getElementById("get");
     if (a) a.href = "https://vircle.onelink.me/zuWb?pid=" + pid + "&c=organic_bio";
