@@ -45,5 +45,9 @@ Tag the bio per platform so installs can be attributed:
     https://get.vircle.ai/?src=ig
     https://get.vircle.ai/?src=tt
     https://get.vircle.ai/?src=yt
+    https://get.vircle.ai/?src=fb
+    https://get.vircle.ai/?src=th
+    https://get.vircle.ai/?src=x
 
-`src` is mapped to the OneLink `pid` on load (instagram / tiktok / youtube).
+`src` is mapped to the OneLink `pid` on load (instagram / tiktok / youtube /
+facebook / threads / x). Any other value keeps the default `pid=web`.
