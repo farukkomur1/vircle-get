@@ -108,7 +108,7 @@
     scrollbar-width: none;
   }
   .shots::-webkit-scrollbar { display: none; }
-  .shots:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; border-radius: 14px; }
+  .shots:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
   /* Sized against VIEWPORT HEIGHT, not width. Sizing by width made them 524px
      tall on a phone and pushed the button off screen, which is the one thing
      this page cannot afford. Capping at 38vh keeps the whole row plus the CTA
@@ -244,13 +244,14 @@
  *
  * Detection is a user-agent test because there is no reliable feature test for
  * "am I inside someone else's webview". Instagram, Facebook, Messenger,
- * TikTok, Snapchat, LinkedIn and Twitter all announce themselves in the UA. A
+ * TikTok, Snapchat, LinkedIn, Twitter and Threads ("Barcelona") all announce
+ * themselves in the UA. A
  * false positive costs a tip that was merely unnecessary; a false negative
  * costs the install. So it errs toward showing it.
  */
 (function () {
   var ua = navigator.userAgent || "";
-  if (/Instagram|FBAN|FBAV|FB_IAB|Messenger|TikTok|BytedanceWebview|Snapchat|LinkedInApp|Twitter/i.test(ua)) {
+  if (/Instagram|FBAN|FBAV|FB_IAB|Messenger|TikTok|BytedanceWebview|Snapchat|LinkedInApp|Twitter|Barcelona/i.test(ua)) {
     document.body.className += " inapp-browser";
   }
 
