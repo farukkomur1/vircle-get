@@ -8,6 +8,11 @@ index.html or strings.json, and commit the output:
 
     python3 _i18n/build.py
 
+`python3 _i18n/build.py --check` writes nothing and fails if a committed page
+differs from what it would build (run it before pushing).
+
+The developer comments in index.html are left out of the copies.
+
 Every English fragment below must appear in index.html exactly as written (the
 script stops if one is missing), so an edit to the English copy that is not
 mirrored here fails loudly instead of shipping a half-English page.
@@ -20,6 +25,7 @@ import html
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://get.vircle.ai/"
@@ -81,7 +87,16 @@ def swaps(d, p):
     return s
 
 
+def strip_comments(page):
+    """Drop HTML and block comments; index.html keeps the notes."""
+    page = re.sub(r"\n?<!--.*?-->\n?", "\n", page, flags=re.S)
+    page = re.sub(r"[ \t]*/\*.*?\*/[ \t]*\n?", "", page, flags=re.S)
+    return re.sub(r"\n{3,}", "\n\n", page)
+
+
 def main():
+    check = "--check" in sys.argv[1:]
+    stale = []
     with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
         src = f.read()
     with open(os.path.join(ROOT, "_i18n", "strings.json"), encoding="utf-8") as f:
@@ -93,16 +108,30 @@ def main():
             if got != n:
                 raise SystemExit(f"{d}: expected {n}x {en!r} in index.html, found {got}")
             out = out.replace(en, tr)
+        out = strip_comments(out)
         out = out.replace(
             "<!doctype html>\n",
             "<!doctype html>\n<!-- Generated from /index.html by _i18n/build.py. "
             "Edit those, not this file. -->\n", 1)
         if re.search(r"<em>.*</em>.*<em>", p["h1"]) or "<em>" not in p["h1"]:
             raise SystemExit(f"{d}: the h1 needs exactly one <em> word")
+        path = os.path.join(ROOT, d, "index.html")
+        if check:
+            try:
+                with open(path, encoding="utf-8") as f:
+                    if f.read() != out:
+                        stale.append(d)
+            except FileNotFoundError:
+                stale.append(d)
+            continue
         os.makedirs(os.path.join(ROOT, d), exist_ok=True)
-        with open(os.path.join(ROOT, d, "index.html"), "w", encoding="utf-8") as f:
+        with open(path, "w", encoding="utf-8") as f:
             f.write(out)
         print(f"wrote {d}/index.html")
+    if check:
+        if stale:
+            raise SystemExit("out of date, run python3 _i18n/build.py: " + ", ".join(stale))
+        print("language pages are up to date")
 
 
 if __name__ == "__main__":

@@ -73,7 +73,8 @@ generated from it and `_i18n/strings.json`:
 
     python3 _i18n/build.py
 
-Rerun it after every change to `index.html` and commit the output. There is no
+Rerun it after every change to `index.html` and commit the output. `python3 _i18n/build.py --check` says whether
+the committed pages are current. There is no
 language detection (no script may navigate), so a bio for a given language
 links straight to its page, keeping the tag: `https://get.vircle.ai/tr/?src=ig`.
 The language links in the footer drop `?src`.

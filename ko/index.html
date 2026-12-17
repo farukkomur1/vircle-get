@@ -29,55 +29,11 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<!--
-  The install page.
-
-  WHY IT EXISTS. Every automatic path died inside Instagram's in-app browser.
-  Instagram renders links in a WKWebView where the host app decides which URL
-  schemes may launch, and it refuses itms-appss://, so the chain
-  onelink -> apps.apple.com -> itms-appss:// never completes and the viewer sees
-  a page that will not load. AppsFlyer's own remedy, a Social App Landing Page,
-  was configured correctly and never rendered: vircle-lp.onelink.me returns a
-  301 with a zero-length body on every request and every user agent.
-
-  WHY THIS WORKS. A button press is a USER GESTURE, and in-app browsers allow
-  gestures to open the store even when they block automatic redirects. So there
-  is no meta refresh, no script, no automatic anything. A page that renders, and
-  a button a person taps.
-
-  CONFIRMED ON DEVICE 2026-08-12: tapped from inside Instagram, the store opens
-  from the button directly. No "open in browser" step is required.
-
-  THE PAGE IS THE FIX, NOT THE INSTRUCTION. Do not be tempted to "simplify" this
-  by putting the OneLink straight in the bio and deleting the page. That exact
-  configuration was measured and FAILS: bio -> OneLink -> store never completes,
-  because there is no page and therefore no gesture. The page is load-bearing.
-  The in-app notice below is only a fallback for a client that behaves
-  differently; it is deliberately not an instruction anyone must follow.
-
-  ATTRIBUTION SURVIVES because the buttons are OneLink URLs. AppsFlyer registers
-  the click on the way through, so pid and c still reach the install. Never
-  append parameters to them: the template has Secure Shortlinks on, and an added
-  parameter silently stops that click being attributed.
-
-  DESIGN is lifted from the App Store screenshots, which are the real marketing
-  system: amber field, charcoal ink, exactly ONE accented word in red, very
-  heavy tight-tracked type. Same rule the video renderer follows in brand.ts.
-  Two accents on one screen and it stops reading as Vircle.
-
-  The only external requests are Apple's CDN for the icon and the store
-  screenshots. They are hotlinked, so they show whatever set was current when
-  their URLs were copied here; a new store set needs new URLs (and new
-  width/height) in this file. The favicon and apple-touch-icon are local files,
-  made from the app icon in the iOS project.
--->
-
 <style>
   :root {
     --amber: #FFC220;
     --ink: #2A2A2E;
-    --accent: #C0301B; /* 3.5:1 on amber; #E8442C was 2.45:1, below AA for large text */
-    --cream: #F6EFE1;
+    --accent: #C0301B;    --cream: #F6EFE1;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; }
@@ -104,18 +60,12 @@
     text-align: center;
   }
   h1 em { color: var(--accent); font-style: normal; }
-  /* Tight tracking suits Latin display type, not CJK (the language pages). */
   :lang(ja) h1, :lang(ko) h1, :lang(zh) h1 { letter-spacing: 0; }
   .sub {
     margin: 0 0 26px; font-size: 16.5px; font-weight: 500;
     opacity: .74; max-width: 28ch; text-align: center;
   }
 
-  /* Screenshots, straight off the store. Scrolls inside its own track so the
-     page body never scrolls sideways. */
-  /* calc(100% + 44px) rather than 100vw: 100vw includes the scrollbar gutter on
-     desktop and, combined with the negative margins, pushes the body wider than
-     the viewport. That is a horizontal page scroll, which reads as broken. */
   .shots {
     display: flex; gap: 12px; overflow-x: auto;
     width: calc(100% + 44px); max-width: calc(100vw);
@@ -126,11 +76,6 @@
   }
   .shots::-webkit-scrollbar { display: none; }
   .shots:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
-  /* Sized against VIEWPORT HEIGHT, not width. Sizing by width made them 524px
-     tall on a phone and pushed the button off screen, which is the one thing
-     this page cannot afford. Capping at 38vh keeps the whole row plus the CTA
-     in view, and the headline inside each screenshot stays legible, which it
-     was not at the original 300px (they rendered 139px wide and unreadable). */
   .shots img {
     height: min(38vh, 340px);
     width: auto;
@@ -154,15 +99,6 @@
   a.btn:active { transform: translateY(1px); }
   .tiny { font-size: 13px; color: #4A3B14; margin: 10px 0 0; }
 
-  /* The in-app browser fallback. Hidden by default and revealed only when the
-     page detects it is inside one, so desktop and Safari visitors never see
-     an instruction that does not apply to them.
-
-     It sits BELOW the button and is phrased as a recovery step, not a
-     precondition. It used to sit above and read "Open this in your browser
-     first", which was wrong: device testing on 2026-08-12 showed the store
-     opens straight from the button inside Instagram, so that wording put an
-     unnecessary step in front of the one thing this page exists to get tapped. */
   .inapp { display: none; }
   body.inapp-browser .inapp {
     display: block;
@@ -187,12 +123,6 @@
     margin-top: 20px; font-size: 12.5px; color: #4A3B14;
     max-width: 32ch; text-align: center; line-height: 1.5;
   }
-  /* Desktop only (VIRG-012). OneLink sends a computer to the App Store web
-     page, which is no use to an Android owner, so a computer also gets a QR
-     code for the phone and both store links. Pure CSS: phones and tablets
-     (no fine pointer, or narrower than 900px) never see it, and their layout
-     is unchanged. qr.svg encodes the default button href above exactly, made
-     with segno; if that href changes, remake the QR. */
   .desk { display: none; }
   @media (min-width: 900px) and (hover: hover) and (pointer: fine) {
     .desk {
@@ -223,28 +153,6 @@
 <h1><em>텍스트</em>로 즐기는 AI 캐릭터.</h1>
 <p class="sub">사람처럼 답장하는 스토리와 친구.</p>
 
-<!--
-  BUTTONS BEFORE SCREENSHOTS, deliberately. Sizing the screenshots to be legible
-  made them tall enough to push the CTA below the fold, and a page whose only
-  job is one tap must never hide the thing being tapped. Ask first, justify
-  underneath.
--->
-<!-- ONE button, because AppsFlyer OneLink decides the store from the device.
-     Verified with real user agents rather than assumed:
-
-       iOS      -> apps.apple.com/US/app/id6752336576
-       Android  -> market://details?id=com.tech.vircle   (opens the Play app)
-       desktop  -> the App Store web page
-
-     The pid and campaign survive the hop: the Android referrer comes back
-     carrying pid=instagram&c=organic_bio, so attribution is recorded at click
-     time rather than guessed later.
-
-     Earlier this route was rejected because bio -> OneLink -> store failed on
-     a real device. That objection is gone: with this page in between, the tap
-     on the button is a user gesture, and the store opens from it even inside
-     Instagram's browser (device test, 2026-08-12). The in-app notice below the
-     button is only the fallback for a client that still blocks it. -->
 <a class="btn" id="get" href="https://vircle.onelink.me/zuWb?pid=web&c=organic_bio">Vircle 받기</a>
 
 <p class="tiny">무료. iPhone 및 Android. 17세 이상.</p>
@@ -295,45 +203,17 @@
 </p>
 
 <script>
-/* The ONLY script on this page. It runs once on load and does two things: it
- * adds a class name to reveal the in-app tip, and it sets the button's href
- * from ?src=.
- *
- * It does not intercept clicks, rewrite hrefs at click time, or navigate.
- * Those are exactly what broke this on Wix: the framework cancelled the link
- * and did the navigation itself, so the tap never reached the OS as a link
- * activation. The anchor stays a plain link -- class and href, nothing else,
- * and no listener is ever attached to it.
- *
- * Detection is a user-agent test because there is no reliable feature test for
- * "am I inside someone else's webview". Instagram, Facebook, Messenger,
- * TikTok, Snapchat, LinkedIn, Twitter and Threads ("Barcelona") all announce
- * themselves in the UA. A
- * false positive costs a tip that was merely unnecessary; a false negative
- * costs the install. So it errs toward showing it.
- */
 (function () {
   var ua = navigator.userAgent || "";
   if (/Instagram|FBAN|FBAV|FB_IAB|Messenger|TikTok|BytedanceWebview|Snapchat|LinkedInApp|Twitter|Barcelona/i.test(ua)) {
     document.body.className += " inapp-browser";
   }
 
-  /* Carry the channel into the OneLink so an install can be attributed to the
-   * platform it came from. Each bio is tagged with one of the keys of PID
-   * below (?src=ig, ?src=fb, ...); anything else keeps the default pid=web.
-   *
-   * The href is set ON LOAD, never on click. By the time anyone taps, this is
-   * an ordinary anchor with an ordinary href and no listener -- which is the
-   * whole difference from the Wix page, where the click itself was cancelled
-   * and replaced by a scripted navigation.
-   */
   var PID = {
     ig: "instagram", tt: "tiktok", yt: "youtube",
     fb: "facebook", th: "threads", x: "x"
   };
   var src = (location.search.match(/[?&]src=([a-z]+)/i) || [])[1];
-  /* Own keys only: a bare lookup would also find inherited names, so
-   * ?src=constructor or ?src=toString wrote function text into the pid. */
   var key = (src || "").toLowerCase();
   var pid = Object.prototype.hasOwnProperty.call(PID, key) ? PID[key] : "";
   if (pid) {
