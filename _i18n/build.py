@@ -68,7 +68,7 @@ def swaps(d, p):
         ("<p><b>On a computer?</b>Scan the code with your phone's camera.</p>",
          f"<p>{p['desk']}</p>", 1),
         ("<b>Store didn't open?</b>", f"<b>{esc(p['nostore'])}</b>", 1),
-        ('Tap the menu at the top right <span class="menus">(<span class="dots">&#8943;</span> or <span class="dots">&#8942;</span>)</span>, then\n'
+        ('Tap the menu at the top right <span class="menus" aria-hidden="true">(<span class="dots">&#8943;</span> or <span class="dots">&#8942;</span>)</span>, then\n'
          '  <b style="display:inline">Open in browser</b> or <b style="display:inline">Open in external browser</b>, and tap the button again.',
          p["tip"], 1),
         ('aria-label="App screenshots"', f'aria-label="{esc(p["aria"])}"', 1),

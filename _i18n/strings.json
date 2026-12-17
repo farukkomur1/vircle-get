@@ -21,7 +21,7 @@
    "qralt": "QR-Code: mit dem Handy scannen, um Vircle zu laden",
    "desk": "<b>Am Computer?</b>Scanne den Code mit der Kamera deines Handys.",
    "nostore": "Store nicht geöffnet?",
-   "tip": "Tippe oben rechts auf das Menü <span class=\"menus\">(<span class=\"dots\">&#8943;</span> oder <span class=\"dots\">&#8942;</span>)</span>, dann auf\n  <b style=\"display:inline\">Im Browser öffnen</b> oder <b style=\"display:inline\">Im externen Browser öffnen</b>, und tippe noch einmal auf den Button.",
+   "tip": "Tippe oben rechts auf das Menü <span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> oder <span class=\"dots\">&#8942;</span>)</span>, dann auf\n  <b style=\"display:inline\">Im Browser öffnen</b> oder <b style=\"display:inline\">Im externen Browser öffnen</b>, und tippe noch einmal auf den Button.",
    "aria": "App-Screenshots",
    "alts": [
     "Erstelle KI-Helfer für jeden Bereich deines Lebens",
@@ -47,7 +47,7 @@
    "qralt": "Código QR: escanéalo con tu móvil para conseguir Vircle",
    "desk": "<b>¿Estás en un ordenador?</b>Escanea el código con la cámara de tu móvil.",
    "nostore": "¿No se abrió la tienda?",
-   "tip": "Toca el menú arriba a la derecha <span class=\"menus\">(<span class=\"dots\">&#8943;</span> o <span class=\"dots\">&#8942;</span>)</span>, luego\n  <b style=\"display:inline\">Abrir en el navegador</b> o <b style=\"display:inline\">Abrir en un navegador externo</b>, y vuelve a tocar el botón.",
+   "tip": "Toca el menú arriba a la derecha <span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> o <span class=\"dots\">&#8942;</span>)</span>, luego\n  <b style=\"display:inline\">Abrir en el navegador</b> o <b style=\"display:inline\">Abrir en un navegador externo</b>, y vuelve a tocar el botón.",
    "aria": "Capturas de la app",
    "alts": [
     "Crea asistentes de IA para cada parte de tu vida",
@@ -73,7 +73,7 @@
    "qralt": "Code QR : scannez-le avec votre téléphone pour obtenir Vircle",
    "desk": "<b>Sur un ordinateur ?</b>Scannez le code avec l’appareil photo de votre téléphone.",
    "nostore": "La boutique ne s’est pas ouverte ?",
-   "tip": "Touchez le menu en haut à droite <span class=\"menus\">(<span class=\"dots\">&#8943;</span> ou <span class=\"dots\">&#8942;</span>)</span>, puis\n  <b style=\"display:inline\">Ouvrir dans le navigateur</b> ou <b style=\"display:inline\">Ouvrir dans un navigateur externe</b>, et touchez à nouveau le bouton.",
+   "tip": "Touchez le menu en haut à droite <span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> ou <span class=\"dots\">&#8942;</span>)</span>, puis\n  <b style=\"display:inline\">Ouvrir dans le navigateur</b> ou <b style=\"display:inline\">Ouvrir dans un navigateur externe</b>, et touchez à nouveau le bouton.",
    "aria": "Captures d’écran de l’app",
    "alts": [
     "Créez des assistants IA pour chaque partie de votre vie",
@@ -99,7 +99,7 @@
    "qralt": "Codice QR: scansionalo con il telefono per scaricare Vircle",
    "desk": "<b>Sei al computer?</b>Scansiona il codice con la fotocamera del telefono.",
    "nostore": "Lo store non si è aperto?",
-   "tip": "Tocca il menu in alto a destra <span class=\"menus\">(<span class=\"dots\">&#8943;</span> o <span class=\"dots\">&#8942;</span>)</span>, poi\n  <b style=\"display:inline\">Apri nel browser</b> o <b style=\"display:inline\">Apri nel browser esterno</b>, e tocca di nuovo il pulsante.",
+   "tip": "Tocca il menu in alto a destra <span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> o <span class=\"dots\">&#8942;</span>)</span>, poi\n  <b style=\"display:inline\">Apri nel browser</b> o <b style=\"display:inline\">Apri nel browser esterno</b>, e tocca di nuovo il pulsante.",
    "aria": "Screenshot dell’app",
    "alts": [
     "Crea assistenti IA per ogni parte della tua vita",
@@ -125,7 +125,7 @@
    "qralt": "QRコード：スマートフォンで読み取ってVircleを入手",
    "desk": "<b>パソコンでご覧ですか？</b>スマートフォンのカメラでコードを読み取ってください。",
    "nostore": "ストアが開かない場合",
-   "tip": "右上のメニュー<span class=\"menus\">（<span class=\"dots\">&#8943;</span>または<span class=\"dots\">&#8942;</span>）</span>をタップし、\n  <b style=\"display:inline\">ブラウザで開く</b>または<b style=\"display:inline\">外部ブラウザで開く</b>を選んでから、もう一度ボタンをタップしてください。",
+   "tip": "右上のメニュー<span class=\"menus\" aria-hidden=\"true\">（<span class=\"dots\">&#8943;</span>または<span class=\"dots\">&#8942;</span>）</span>をタップし、\n  <b style=\"display:inline\">ブラウザで開く</b>または<b style=\"display:inline\">外部ブラウザで開く</b>を選んでから、もう一度ボタンをタップしてください。",
    "aria": "アプリのスクリーンショット",
    "alts": [
     "生活のあらゆる場面にAIヘルパーを",
@@ -151,7 +151,7 @@
    "qralt": "QR 코드: 휴대폰으로 스캔해 Vircle 받기",
    "desk": "<b>컴퓨터로 보고 계신가요?</b>휴대폰 카메라로 코드를 스캔하세요.",
    "nostore": "스토어가 열리지 않나요?",
-   "tip": "오른쪽 위의 메뉴<span class=\"menus\">(<span class=\"dots\">&#8943;</span> 또는 <span class=\"dots\">&#8942;</span>)</span>를 탭한 다음\n  <b style=\"display:inline\">브라우저에서 열기</b> 또는 <b style=\"display:inline\">외부 브라우저에서 열기</b>를 선택하고 버튼을 다시 탭하세요.",
+   "tip": "오른쪽 위의 메뉴<span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> 또는 <span class=\"dots\">&#8942;</span>)</span>를 탭한 다음\n  <b style=\"display:inline\">브라우저에서 열기</b> 또는 <b style=\"display:inline\">외부 브라우저에서 열기</b>를 선택하고 버튼을 다시 탭하세요.",
    "aria": "앱 스크린샷",
    "alts": [
     "삶의 모든 순간을 위한 AI 도우미를 만드세요",
@@ -177,7 +177,7 @@
    "qralt": "Código QR: escaneie com o celular para baixar o Vircle",
    "desk": "<b>Está no computador?</b>Escaneie o código com a câmera do celular.",
    "nostore": "A loja não abriu?",
-   "tip": "Toque no menu no canto superior direito <span class=\"menus\">(<span class=\"dots\">&#8943;</span> ou <span class=\"dots\">&#8942;</span>)</span>, depois em\n  <b style=\"display:inline\">Abrir no navegador</b> ou <b style=\"display:inline\">Abrir em navegador externo</b>, e toque no botão de novo.",
+   "tip": "Toque no menu no canto superior direito <span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> ou <span class=\"dots\">&#8942;</span>)</span>, depois em\n  <b style=\"display:inline\">Abrir no navegador</b> ou <b style=\"display:inline\">Abrir em navegador externo</b>, e toque no botão de novo.",
    "aria": "Capturas de tela do app",
    "alts": [
     "Crie assistentes de IA para cada parte da sua vida",
@@ -203,7 +203,7 @@
    "qralt": "QR-код: отсканируйте телефоном, чтобы скачать Vircle",
    "desk": "<b>Вы за компьютером?</b>Отсканируйте код камерой телефона.",
    "nostore": "Магазин не открылся?",
-   "tip": "Нажмите меню вверху справа <span class=\"menus\">(<span class=\"dots\">&#8943;</span> или <span class=\"dots\">&#8942;</span>)</span>, затем\n  <b style=\"display:inline\">Открыть в браузере</b> или <b style=\"display:inline\">Открыть во внешнем браузере</b>, и снова нажмите кнопку.",
+   "tip": "Нажмите меню вверху справа <span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> или <span class=\"dots\">&#8942;</span>)</span>, затем\n  <b style=\"display:inline\">Открыть в браузере</b> или <b style=\"display:inline\">Открыть во внешнем браузере</b>, и снова нажмите кнопку.",
    "aria": "Скриншоты приложения",
    "alts": [
     "Создавайте ИИ-помощников для любой сферы жизни",
@@ -229,7 +229,7 @@
    "qralt": "QR kodu: Vircle'ı indirmek için telefonunla tara",
    "desk": "<b>Bilgisayarda mısın?</b>Kodu telefonunun kamerasıyla tara.",
    "nostore": "Mağaza açılmadı mı?",
-   "tip": "Sağ üstteki menüye <span class=\"menus\">(<span class=\"dots\">&#8943;</span> veya <span class=\"dots\">&#8942;</span>)</span> dokun, ardından\n  <b style=\"display:inline\">Tarayıcıda aç</b> ya da <b style=\"display:inline\">Harici tarayıcıda aç</b> seçeneğini seç ve düğmeye tekrar dokun.",
+   "tip": "Sağ üstteki menüye <span class=\"menus\" aria-hidden=\"true\">(<span class=\"dots\">&#8943;</span> veya <span class=\"dots\">&#8942;</span>)</span> dokun, ardından\n  <b style=\"display:inline\">Tarayıcıda aç</b> ya da <b style=\"display:inline\">Harici tarayıcıda aç</b> seçeneğini seç ve düğmeye tekrar dokun.",
    "aria": "Uygulama ekran görüntüleri",
    "alts": [
     "Hayatının her alanı için yapay zeka yardımcıları oluştur",
@@ -255,7 +255,7 @@
    "qralt": "二维码：用手机扫描即可获取 Vircle",
    "desk": "<b>在用电脑？</b>用手机相机扫描二维码。",
    "nostore": "应用商店没有打开？",
-   "tip": "点击右上角的菜单<span class=\"menus\">（<span class=\"dots\">&#8943;</span> 或 <span class=\"dots\">&#8942;</span>）</span>，然后选择\n  <b style=\"display:inline\">在浏览器中打开</b>或<b style=\"display:inline\">在外部浏览器中打开</b>，再点一次按钮。",
+   "tip": "点击右上角的菜单<span class=\"menus\" aria-hidden=\"true\">（<span class=\"dots\">&#8943;</span> 或 <span class=\"dots\">&#8942;</span>）</span>，然后选择\n  <b style=\"display:inline\">在浏览器中打开</b>或<b style=\"display:inline\">在外部浏览器中打开</b>，再点一次按钮。",
    "aria": "应用截图",
    "alts": [
     "为生活的每个方面创建 AI 助手",
