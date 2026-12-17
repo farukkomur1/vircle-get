@@ -51,3 +51,30 @@ Tag the bio per platform so installs can be attributed:
 
 `src` is mapped to the OneLink `pid` on load (instagram / tiktok / youtube /
 facebook / threads / x). Any other value keeps the default `pid=web`.
+
+## Desktop QR code
+
+On a computer (a fine pointer and at least 900px wide) the page also shows a
+QR code and plain App Store and Google Play links; phones never see them.
+`qr.svg` encodes the default button href exactly
+(`https://vircle.onelink.me/zuWb?pid=web&c=organic_bio`). If that href
+changes, remake it, for example with segno:
+
+    python3 -c "import segno; segno.make('<href>', error='m').save('qr.svg', border=4, dark='#2A2A2E', light='#FFFFFF', xmldecl=False, omitsize=True)"
+
+and check that it scans before committing. The two store links skip OneLink,
+so installs from them are not attributed.
+
+## Languages
+
+`/index.html` is English and the only page edited by hand. `/de/`, `/es/`,
+`/fr/`, `/it/`, `/ja/`, `/ko/`, `/pt/`, `/ru/`, `/tr/` and `/zh/` are
+generated from it and `_i18n/strings.json`:
+
+    python3 _i18n/build.py
+
+Rerun it after every change to `index.html` and commit the output. There is no
+language detection (no script may navigate), so a bio for a given language
+links straight to its page, keeping the tag: `https://get.vircle.ai/tr/?src=ig`.
+The language links in the footer drop `?src`.
+

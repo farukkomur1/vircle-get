@@ -8,6 +8,20 @@
 <meta property="og:description" content="AI characters you play by text.">
 <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/b5/d8/1fb5d8fe-a6c7-b1dc-fccc-14502fa68a07/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg">
 <meta property="og:url" content="https://get.vircle.ai/">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://get.vircle.ai/">
+<link rel="alternate" hreflang="en" href="https://get.vircle.ai/">
+<link rel="alternate" hreflang="de" href="https://get.vircle.ai/de/">
+<link rel="alternate" hreflang="es" href="https://get.vircle.ai/es/">
+<link rel="alternate" hreflang="fr" href="https://get.vircle.ai/fr/">
+<link rel="alternate" hreflang="it" href="https://get.vircle.ai/it/">
+<link rel="alternate" hreflang="ja" href="https://get.vircle.ai/ja/">
+<link rel="alternate" hreflang="ko" href="https://get.vircle.ai/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://get.vircle.ai/pt/">
+<link rel="alternate" hreflang="ru" href="https://get.vircle.ai/ru/">
+<link rel="alternate" hreflang="tr" href="https://get.vircle.ai/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://get.vircle.ai/zh/">
+<link rel="alternate" hreflang="x-default" href="https://get.vircle.ai/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -89,6 +103,8 @@
     text-align: center;
   }
   h1 em { color: var(--accent); font-style: normal; }
+  /* Tight tracking suits Latin display type, not CJK (the language pages). */
+  :lang(ja) h1, :lang(ko) h1, :lang(zh) h1 { letter-spacing: 0; }
   .sub {
     margin: 0 0 26px; font-size: 16.5px; font-weight: 500;
     opacity: .74; max-width: 28ch; text-align: center;
@@ -170,7 +186,30 @@
     margin-top: 20px; font-size: 12.5px; color: #4A3B14;
     max-width: 32ch; text-align: center; line-height: 1.5;
   }
+  /* Desktop only (VIRG-012). OneLink sends a computer to the App Store web
+     page, which is no use to an Android owner, so a computer also gets a QR
+     code for the phone and both store links. Pure CSS: phones and tablets
+     (no fine pointer, or narrower than 900px) never see it, and their layout
+     is unchanged. qr.svg encodes the default button href above exactly, made
+     with segno; if that href changes, remake the QR. */
+  .desk { display: none; }
+  @media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+    .desk {
+      display: flex; align-items: center; gap: 18px;
+      margin: 18px 0 8px; padding: 14px 18px;
+      background: #FFFFFF; border-radius: 16px;
+      box-shadow: 0 8px 22px rgba(42,42,46,.14);
+      text-align: left; max-width: 440px;
+    }
+  }
+  .desk img { width: 132px; height: 132px; display: block; flex: 0 0 auto; image-rendering: pixelated; }
+  .desk p { margin: 0 0 8px; font-size: 15px; line-height: 1.4; }
+  .desk b { display: block; font-size: 16px; }
+  .desk a { color: var(--ink); font-weight: 600; text-decoration: underline; display: inline-block; padding: 4px 0; margin-right: 14px; }
   .legal { margin: 4px 0 24px; font-size: 12.5px; text-align: center; }
+  .langs { margin: -14px 0 24px; font-size: 12.5px; text-align: center; max-width: 340px; line-height: 1.4; }
+  .langs a { color: #4A3B14; display: inline-block; padding: 8px 5px; }
+  .langs a[aria-current] { font-weight: 700; text-decoration: none; }
   .legal a {
     color: #4A3B14; text-decoration: underline;
     display: inline-block; padding: 10px 6px;
@@ -209,6 +248,15 @@
 
 <p class="tiny">Free. iPhone and Android. Rated 17+.</p>
 
+<div class="desk">
+  <img src="/qr.svg" width="132" height="132" alt="QR code: scan it with your phone to get Vircle">
+  <div>
+    <p><b>On a computer?</b>Scan the code with your phone's camera.</p>
+    <a href="https://apps.apple.com/app/id6752336576">App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.tech.vircle">Google Play</a>
+  </div>
+</div>
+
 <div class="inapp">
   <b>Store didn't open?</b>
   Tap <span class="dots">&#8943;</span> at the top right, then
@@ -229,6 +277,20 @@
   <a href="https://www.vircle.ai/privacy-policy">Privacy</a>
   <a href="https://www.vircle.ai/terms-and-conditions">Terms</a>
   <a href="mailto:info@vircle.ai">Support: info@vircle.ai</a>
+</p>
+
+<p class="langs">
+  <a href="/" hreflang="en" lang="en" aria-current="page">English</a>
+  <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+  <a href="/es/" hreflang="es" lang="es">Español</a>
+  <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+  <a href="/it/" hreflang="it" lang="it">Italiano</a>
+  <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
+  <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+  <a href="/pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+  <a href="/ru/" hreflang="ru" lang="ru">Русский</a>
+  <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>
+  <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 </p>
 
 <script>
