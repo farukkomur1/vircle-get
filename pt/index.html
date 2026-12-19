@@ -1,0 +1,224 @@
+<!doctype html>
+<!-- Generated from /index.html by _i18n/build.py. Edit those, not this file. -->
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vircle: Chat Personagens IA</title>
+<meta name="description" content="Converse com personagens de IA.">
+<meta property="og:title" content="Vircle: Chat Personagens IA">
+<meta property="og:description" content="Converse com personagens de IA.">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/b5/d8/1fb5d8fe-a6c7-b1dc-fccc-14502fa68a07/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg">
+<meta property="og:url" content="https://get.vircle.ai/pt/">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://get.vircle.ai/pt/">
+<link rel="alternate" hreflang="en" href="https://get.vircle.ai/">
+<link rel="alternate" hreflang="de" href="https://get.vircle.ai/de/">
+<link rel="alternate" hreflang="es" href="https://get.vircle.ai/es/">
+<link rel="alternate" hreflang="fr" href="https://get.vircle.ai/fr/">
+<link rel="alternate" hreflang="it" href="https://get.vircle.ai/it/">
+<link rel="alternate" hreflang="ja" href="https://get.vircle.ai/ja/">
+<link rel="alternate" hreflang="ko" href="https://get.vircle.ai/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://get.vircle.ai/pt/">
+<link rel="alternate" hreflang="ru" href="https://get.vircle.ai/ru/">
+<link rel="alternate" hreflang="tr" href="https://get.vircle.ai/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://get.vircle.ai/zh/">
+<link rel="alternate" hreflang="x-default" href="https://get.vircle.ai/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<style>
+  :root {
+    --amber: #FFC220;
+    --ink: #2A2A2E;
+    --accent: #C0301B;    --cream: #F6EFE1;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; }
+  body {
+    background: var(--amber);
+    color: var(--ink);
+    font: 400 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 40px 22px calc(34px + env(safe-area-inset-bottom));
+    display: flex; flex-direction: column; align-items: center;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  .icon {
+    width: 88px; height: 88px; border-radius: 20px; display: block;
+    box-shadow: 0 10px 30px rgba(42,42,46,.24);
+  }
+  h1 {
+    font-size: clamp(32px, 9.5vw, 46px);
+    line-height: 1.02;
+    font-weight: 800;
+    letter-spacing: -1.6px;
+    margin: 24px 0 10px;
+    max-width: 12ch;
+    text-align: center;
+  }
+  h1 em { color: var(--accent); font-style: normal; }
+  :lang(ja) h1, :lang(ko) h1, :lang(zh) h1 { letter-spacing: 0; }
+  .sub {
+    margin: 0 0 26px; font-size: 16.5px; font-weight: 500;
+    opacity: .74; max-width: 28ch; text-align: center;
+  }
+
+  .shots {
+    display: flex; gap: 12px; overflow-x: auto;
+    width: calc(100% + 44px); max-width: calc(100vw);
+    padding: 14px 22px 6px; margin: 0 -22px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
+  .shots img {
+    height: min(38vh, 340px);
+    width: auto;
+    border-radius: 14px; flex: 0 0 auto;
+    scroll-snap-align: center;
+    box-shadow: 0 8px 26px rgba(42,42,46,.20);
+  }
+
+  a.btn {
+    display: block; width: 100%; max-width: 340px;
+    background: var(--ink); color: var(--cream);
+    text-decoration: none; font-weight: 700; font-size: 17.5px;
+    padding: 18px 22px; border-radius: 999px; margin-bottom: 11px;
+    text-align: center;
+    box-shadow: 0 8px 22px rgba(42,42,46,.22);
+  }
+  a.btn.alt {
+    background: transparent; color: var(--ink);
+    box-shadow: none; border: 2px solid rgba(42,42,46,.22);
+  }
+  a.btn:active { transform: translateY(1px); }
+  .tiny { font-size: 13px; color: #4A3B14; margin: 10px 0 0; }
+
+  .inapp { display: none; }
+  body.inapp-browser .inapp {
+    display: block;
+    margin: 18px auto 0;
+    max-width: 340px;
+    background: #FFF3D1;
+    border: 1px solid #E8C766;
+    border-radius: 12px;
+    padding: 13px 15px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: #4A3B14;
+    text-align: left;
+  }
+  body.inapp-browser .inapp b { display: block; margin-bottom: 4px; color: #2B2308; }
+  body.inapp-browser .inapp .dots {
+    display: inline-block; font-weight: 700; letter-spacing: 1px;
+    background: #fff; border: 1px solid #E8C766; border-radius: 5px;
+    padding: 0 6px; margin: 0 2px;
+  }
+  .foot {
+    margin-top: 20px; font-size: 12.5px; color: #4A3B14;
+    max-width: 32ch; text-align: center; line-height: 1.5;
+  }
+  .desk { display: none; }
+  @media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+    .desk {
+      display: flex; align-items: center; gap: 18px;
+      margin: 18px 0 8px; padding: 14px 18px;
+      background: #FFFFFF; border-radius: 16px;
+      box-shadow: 0 8px 22px rgba(42,42,46,.14);
+      text-align: left; max-width: 440px;
+    }
+  }
+  .desk img { width: 132px; height: 132px; display: block; flex: 0 0 auto; image-rendering: pixelated; }
+  .desk p { margin: 0 0 8px; font-size: 15px; line-height: 1.4; }
+  .desk b { display: block; font-size: 16px; }
+  .desk a { color: var(--ink); font-weight: 600; text-decoration: underline; display: inline-block; padding: 4px 0; margin-right: 14px; }
+  .legal { margin: 4px 0 24px; font-size: 12.5px; text-align: center; }
+  .langs { margin: -14px 0 24px; font-size: 12.5px; text-align: center; max-width: 340px; line-height: 1.4; }
+  .langs a { color: #4A3B14; display: inline-block; padding: 8px 5px; }
+  .langs a[aria-current] { font-weight: 700; text-decoration: none; }
+  .legal a {
+    color: #4A3B14; text-decoration: underline;
+    display: inline-block; padding: 10px 6px;
+  }
+</style>
+
+<img class="icon" alt="Vircle" width="88" height="88"
+     src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/b5/d8/1fb5d8fe-a6c7-b1dc-fccc-14502fa68a07/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg">
+
+<h1>Personagens de IA para jogar por <em>texto</em>.</h1>
+<p class="sub">Histórias e companheiros que respondem como pessoas.</p>
+
+<a class="btn" id="get" href="https://vircle.onelink.me/zuWb?pid=web&c=organic_bio">Baixar o Vircle</a>
+
+<p class="tiny">Grátis. iPhone e Android. Classificação 17+.</p>
+
+<div class="desk">
+  <img src="/qr.svg" width="132" height="132" alt="Código QR: escaneie com o celular para baixar o Vircle">
+  <div>
+    <p><b>Está no computador?</b>Escaneie o código com a câmera do celular.</p>
+    <a href="https://apps.apple.com/app/id6752336576">App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.tech.vircle">Google Play</a>
+  </div>
+</div>
+
+<div class="inapp">
+  <b>A loja não abriu?</b>
+  Toque em <span class="dots">&#8943;</span> no canto superior direito, depois em
+  <b style="display:inline">Abrir no navegador</b> e toque no botão de novo.
+</div>
+
+<div class="shots" tabindex="0" role="region" aria-label="Capturas de tela do app">
+  <img width="600" height="1299" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/19/b7/fd19b773-b7a4-d8bb-1bad-4b227aa1cf3f/image_2560.jpg/600x0w.jpg" alt="Crie assistentes de IA para cada parte da sua vida">
+  <img width="600" height="1299" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/b1/13/9bb113ea-dbc3-b644-eeae-4a79202031cf/image_2561.jpg/600x0w.jpg" alt="Seus especialistas, mentores, assistentes e amigos de IA pessoais">
+  <img width="600" height="1299" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/1c/f3/401cf36e-e450-9ac0-bdc5-adab3a2b3a16/image_2563.jpg/600x0w.jpg" alt="Uma IA que toma a iniciativa, não só reage">
+  <img width="600" height="1299" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/5b/49/245b49d2-ef76-230c-d7f6-ee38424041f5/image_2566.jpg/600x0w.jpg" alt="Deixe a IA fazer parte do seu dia a dia">
+  <img width="600" height="1299" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/86/3e/dc863e09-629d-691d-c1da-69354b46b739/image_2562.jpg/600x0w.jpg" alt="Lembretes inteligentes que realmente lembram de você">
+</div>
+
+<p class="foot">Download grátis. Ficção para entretenimento. Todos em uma história do Vircle são IA, não pessoas reais nem profissionais.</p>
+
+<p class="legal">
+  <a href="https://www.vircle.ai/privacy-policy">Política de Privacidade</a>
+  <a href="https://www.vircle.ai/terms-and-conditions">Termos de Uso</a>
+  <a href="mailto:info@vircle.ai">Suporte: info@vircle.ai</a>
+</p>
+
+<p class="langs">
+  <a href="/" hreflang="en" lang="en">English</a>
+  <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+  <a href="/es/" hreflang="es" lang="es">Español</a>
+  <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+  <a href="/it/" hreflang="it" lang="it">Italiano</a>
+  <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
+  <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+  <a href="/pt/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a>
+  <a href="/ru/" hreflang="ru" lang="ru">Русский</a>
+  <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>
+  <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+</p>
+
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  if (/Instagram|FBAN|FBAV|FB_IAB|Messenger|TikTok|BytedanceWebview|Snapchat|LinkedInApp|Twitter|Barcelona/i.test(ua)) {
+    document.body.className += " inapp-browser";
+  }
+
+  var PID = {
+    ig: "instagram", tt: "tiktok", yt: "youtube",
+    fb: "facebook", th: "threads", x: "x"
+  };
+  var src = (location.search.match(/[?&]src=([a-z]+)/i) || [])[1];
+  var key = (src || "").toLowerCase();
+  var pid = Object.prototype.hasOwnProperty.call(PID, key) ? PID[key] : "";
+  if (pid) {
+    var a = document.getElementById("get");
+    if (a) a.href = "https://vircle.onelink.me/zuWb?pid=" + pid + "&c=organic_bio";
+  }
+})();
+</script>
