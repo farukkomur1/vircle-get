@@ -151,7 +151,7 @@
     box-shadow: none; border: 2px solid rgba(42,42,46,.22);
   }
   a.btn:active { transform: translateY(1px); }
-  .tiny { font-size: 13px; color: #4A3B14; margin: 10px 0 0; }
+  .tiny { font-size: 13px; color: #4A3B14; margin: 10px 0 0; text-align: center; }
 
   /* The in-app browser fallback. Hidden by default and revealed only when the
      page detects it is inside one, so desktop and Safari visitors never see
@@ -182,6 +182,7 @@
     background: #fff; border: 1px solid #E8C766; border-radius: 5px;
     padding: 0 6px; margin: 0 2px;
   }
+  body.inapp-browser .inapp .menus { white-space: nowrap; }
   .foot {
     margin-top: 20px; font-size: 12.5px; color: #4A3B14;
     max-width: 32ch; text-align: center; line-height: 1.5;
@@ -246,7 +247,7 @@
      button is only the fallback for a client that still blocks it. -->
 <a class="btn" id="get" href="https://vircle.onelink.me/zuWb?pid=web&c=organic_bio">Get Vircle</a>
 
-<p class="tiny">Free. iPhone and Android. Rated 17+.</p>
+<p class="tiny">Free to download, optional Premium. iPhone and Android. Rated 17+.</p>
 
 <div class="desk">
   <img src="/qr.svg" width="132" height="132" alt="QR code: scan it with your phone to get Vircle">
@@ -259,8 +260,8 @@
 
 <div class="inapp">
   <b>Store didn't open?</b>
-  Tap <span class="dots">&#8943;</span> at the top right, then
-  <b style="display:inline">Open in browser</b>, and tap the button again.
+  Tap the menu at the top right <span class="menus" aria-hidden="true">(<span class="dots">&#8943;</span> or <span class="dots">&#8942;</span>)</span>, then
+  <b style="display:inline">Open in browser</b> or <b style="display:inline">Open in external browser</b>, and tap the button again.
 </div>
 
 <div class="shots" tabindex="0" role="region" aria-label="App screenshots">
@@ -271,7 +272,7 @@
   <img width="600" height="1299" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/86/3e/dc863e09-629d-691d-c1da-69354b46b739/image_2562.jpg/600x0w.jpg" alt="Smart reminders that actually remember you">
 </div>
 
-<p class="foot">Free to download. AI-generated characters; every story is fiction.</p>
+<p class="foot">AI-generated characters; every story is fiction.</p>
 
 <p class="legal">
   <a href="https://www.vircle.ai/privacy-policy">Privacy</a>

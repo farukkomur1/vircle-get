@@ -97,7 +97,7 @@
     box-shadow: none; border: 2px solid rgba(42,42,46,.22);
   }
   a.btn:active { transform: translateY(1px); }
-  .tiny { font-size: 13px; color: #4A3B14; margin: 10px 0 0; }
+  .tiny { font-size: 13px; color: #4A3B14; margin: 10px 0 0; text-align: center; }
 
   .inapp { display: none; }
   body.inapp-browser .inapp {
@@ -119,6 +119,7 @@
     background: #fff; border: 1px solid #E8C766; border-radius: 5px;
     padding: 0 6px; margin: 0 2px;
   }
+  body.inapp-browser .inapp .menus { white-space: nowrap; }
   .foot {
     margin-top: 20px; font-size: 12.5px; color: #4A3B14;
     max-width: 32ch; text-align: center; line-height: 1.5;
@@ -155,7 +156,7 @@
 
 <a class="btn" id="get" href="https://vircle.onelink.me/zuWb?pid=web&c=organic_bio">Vircleを入手</a>
 
-<p class="tiny">無料。iPhoneとAndroid。17歳以上対象。</p>
+<p class="tiny">ダウンロード無料、Premiumはオプション。iPhoneとAndroid。17歳以上対象。</p>
 
 <div class="desk">
   <img src="/qr.svg" width="132" height="132" alt="QRコード：スマートフォンで読み取ってVircleを入手">
@@ -168,8 +169,8 @@
 
 <div class="inapp">
   <b>ストアが開かない場合</b>
-  右上の<span class="dots">&#8943;</span>をタップし、
-  <b style="display:inline">ブラウザで開く</b>を選んでから、もう一度ボタンをタップしてください。
+  右上のメニュー<span class="menus" aria-hidden="true">（<span class="dots">&#8943;</span>または<span class="dots">&#8942;</span>）</span>をタップし、
+  <b style="display:inline">ブラウザで開く</b>または<b style="display:inline">外部ブラウザで開く</b>を選んでから、もう一度ボタンをタップしてください。
 </div>
 
 <div class="shots" tabindex="0" role="region" aria-label="アプリのスクリーンショット">
@@ -180,7 +181,7 @@
   <img width="600" height="1299" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/86/3e/dc863e09-629d-691d-c1da-69354b46b739/image_2562.jpg/600x0w.jpg" alt="あなたをちゃんと覚えているスマートリマインダー">
 </div>
 
-<p class="foot">無料でダウンロード。娯楽のためのフィクションです。Vircleのストーリーに登場するのはすべてAIで、実在の人物や専門家ではありません。</p>
+<p class="foot">娯楽のためのフィクションです。Vircleのストーリーに登場するのはすべてAIで、実在の人物や専門家ではありません。</p>
 
 <p class="legal">
   <a href="https://www.vircle.ai/privacy-policy">プライバシーポリシー</a>
